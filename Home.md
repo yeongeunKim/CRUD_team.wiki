@@ -12,8 +12,3 @@ Welcome to the CRUD_team wiki!
 11. searchCredit() : 본인이 가지고 있는 과목리스트에서 원하는 학점을 검색하여 찾는 함수 - 김은진
 12. searchMajor() : 과목이 전공인지 교양인지 찾는 함수 - 김영은
 13. selectMenu() : 메뉴 화면을 보여주고, 원하는 메뉴를 선택받는 함수 - 김은진
-14. 구조체 => 김영은
-1) char name[30];//과목명 나타내는 변수
-2) char ProName[20]; // 교수님 성함 나타내는 변수
-3) char major;//전공인지 교양인지 나타내는 변수
-4) int credit; // 학점 나타내는 변수
