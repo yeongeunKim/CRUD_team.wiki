@@ -15,4 +15,12 @@ Welcome to the CRUD_team wiki!
 10. searchCourseProf() : 본인이 가지고 있는 과목리스트에서 원하는 교수님 성함을 검색하여 찾는 함수 - 김영은
 11. searchCredit() : 본인이 가지고 있는 과목리스트에서 원하는 학점을 검색하여 찾는 함수 - 김은진
 12. searchMajor() : 과목이 전공인지 교양인지 찾는 함수 - 김영은
-13. selectMenu() : 메뉴 화면을 보여주고, 원하는 메뉴를 선택받는 함수 - 김은진
+13. selectMenu() : 메뉴 화면을 보여주고, 원하는 메뉴를 선택받는 함수 - 김영은
+14. main.c : 메뉴 선택 시 어떤 함수를 호출하는지에 대해 정의 - 김은진
+15. 구조체 -김영은
+{
+char courseName[30];//과목명
+char proName;//교수님 성함
+char major;//전공/교양
+int credit;//학점수
+}
