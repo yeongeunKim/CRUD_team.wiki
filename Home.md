@@ -17,10 +17,4 @@ Welcome to the CRUD_team wiki!
 12. searchMajor() : 과목이 전공인지 교양인지 찾는 함수 - 김영은
 13. selectMenu() : 메뉴 화면을 보여주고, 원하는 메뉴를 선택받는 함수 - 김영은
 14. main.c : 메뉴 선택 시 어떤 함수를 호출하는지에 대해 정의 - 김은진
-15. 구조체 -김영은
-{
-char courseName[30];//과목명
-char proName;//교수님 성함
-char major;//전공/교양
-int credit;//학점수
-}
+15. Makefile : 김은진 학우님이 일반버전으로 Makefile을 만드시고, 만드신 파일을 바탕으로 김영은 학우가 매크로 버전으로 업데이트.
